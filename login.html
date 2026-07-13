@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Beaura - Login</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f8f6fc;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+    .container {
+      background: #fff;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      width: 350px;
+      text-align: center;
+    }
+    h2 {
+      color: #6a0dad;
+      margin-bottom: 20px;
+    }
+    input {
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      box-sizing: border-box;
+    }
+    button {
+      width: 100%;
+      background: #6a0dad;
+      color: white;
+      border: none;
+      padding: 10px;
+      border-radius: 6px;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+    button:hover {
+      background: #580a9e;
+    }
+    .toggle {
+      margin-top: 15px;
+      font-size: 14px;
+    }
+    .toggle a {
+      color: #6a0dad;
+      text-decoration: none;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    .toggle a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h2 id="form-title">Login</h2>
+
+    <form id="login-form">
+      <input type="email" placeholder="Email" required>
+      <input type="password" placeholder="Password" required>
+      <button type="submit">Login</button>
+    </form>
+
+    <form id="signup-form" style="display:none;">
+      <input type="text" placeholder="Full Name" required>
+      <input type="email" placeholder="Email" required>
+      <input type="password" placeholder="Password" required>
+      <button type="submit">Sign Up</button>
+    </form>
+
+    <div class="toggle">
+      <span id="toggle-text">Don’t have an account? <a onclick="showSignup()">Sign Up</a></span>
+    </div>
+  </div>
+
+  <script>
+    function showSignup() {
+      document.getElementById("login-form").style.display = "none";
+      document.getElementById("signup-form").style.display = "block";
+      document.getElementById("form-title").innerText = "Sign Up";
+      document.getElementById("toggle-text").innerHTML = 
+        'Already have an account? <a onclick="showLogin()">Login</a>';
+    }
+
+    function showLogin() {
+      document.getElementById("signup-form").style.display = "none";
+      document.getElementById("login-form").style.display = "block";
+      document.getElementById("form-title").innerText = "Login";
+      document.getElementById("toggle-text").innerHTML = 
+        'Don’t have an account? <a onclick="showSignup()">Sign Up</a>';
+    }
+  </script>
+
+</body>
+</html>

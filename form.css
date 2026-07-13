@@ -1,0 +1,48 @@
+.order-form {
+  max-width: 500px;
+  margin: 40px auto;
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.order-form h2 {
+  text-align: center;
+  color: #4B0082;
+  margin-bottom: 20px;
+}
+
+.order-form label {
+  display: block;
+  margin-top: 12px;
+  font-weight: bold;
+}
+
+.order-form input,
+.order-form select,
+.order-form textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 6px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.order-form button {
+  margin-top: 20px;
+  width: 100%;
+  background: #4B0082;
+  color: #fff;
+  border: none;
+  padding: 12px;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.order-form button:hover {
+  background: #6A0DAD;
+}
